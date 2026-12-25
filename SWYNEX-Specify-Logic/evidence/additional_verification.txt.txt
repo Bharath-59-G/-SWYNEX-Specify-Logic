@@ -1,0 +1,489 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 18-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 25 21:35:14 2026
+# Process ID         : 4604
+# Current directory  : C:/Users/HP/AppData/Roaming/Xilinx/Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22792
+# Log file           : C:/Users/HP/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file       : C:/Users/HP/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On         : BHARATH
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-1334U
+# CPU Frequency      : 2496 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 12
+# Host memory        : 16806 MB
+# Swap memory        : 16642 MB
+# Total Virtual      : 33449 MB
+# Available Virtual  : 18740 MB
+#-----------------------------------------------------------
+start_gui
+create_project SWYNEX_Digital_Controller C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller -part xa7a12tcpg238-2I
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller'
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/2026.1/Vivado/data/ip'.
+file mkdir C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new
+close [ open C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/Digital_controller.v w ]
+add_files C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/Digital_controller.v
+update_compile_order -fileset sources_1
+close [ open C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v w ]
+add_files C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v
+update_compile_order -fileset sources_1
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+update_compile_order -fileset sources_1
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Fri Dec 25 23:15:14 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'digital_controller_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/2026.1/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'digital_controller_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj digital_controller_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/Digital_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.digital_controller
+Compiling module xil_defaultlib.digital_controller_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot digital_controller_tb_behav
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 1755.266 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '8' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "digital_controller_tb_behav -key {Behavioral:sim_1:Functional:digital_controller_tb} -tclbatch {digital_controller_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source digital_controller_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+------------------------------------
+DIGITAL CONTROLLER TEST STARTED
+------------------------------------
+PASS: Reset=0 Enable=0 A=0 B=0 Output=0
+PASS: Reset=0 Enable=0 A=0 B=1 Output=0
+PASS: Reset=0 Enable=0 A=1 B=0 Output=0
+PASS: Reset=0 Enable=0 A=1 B=1 Output=0
+PASS: Reset=0 Enable=1 A=0 B=0 Output=0
+PASS: Reset=0 Enable=1 A=0 B=1 Output=0
+PASS: Reset=0 Enable=1 A=1 B=0 Output=0
+PASS: Reset=0 Enable=1 A=1 B=1 Output=1
+PASS: Reset=1 Enable=0 A=0 B=0 Output=0
+PASS: Reset=1 Enable=0 A=0 B=1 Output=0
+PASS: Reset=1 Enable=0 A=1 B=0 Output=0
+PASS: Reset=1 Enable=0 A=1 B=1 Output=0
+PASS: Reset=1 Enable=1 A=0 B=0 Output=0
+PASS: Reset=1 Enable=1 A=0 B=1 Output=0
+PASS: Reset=1 Enable=1 A=1 B=0 Output=0
+PASS: Reset=1 Enable=1 A=1 B=1 Output=0
+------------------------------------
+TOTAL TESTS: 16
+PASSED: 16
+FAILED: 0
+------------------------------------
+$finish called at time : 166 ns : File "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" Line 108
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'digital_controller_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:13 . Memory (MB): peak = 1755.266 ; gain = 0.000
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Fri Dec 25 23:25:11 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'digital_controller_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/2026.1/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'digital_controller_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj digital_controller_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/Digital_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.digital_controller
+Compiling module xil_defaultlib.digital_controller_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot digital_controller_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "digital_controller_tb_behav -key {Behavioral:sim_1:Functional:digital_controller_tb} -tclbatch {digital_controller_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source digital_controller_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+----------------------------------------
+DIGITAL CONTROLLER VERIFICATION STARTED
+----------------------------------------
+PASS: Reset=0 Enable=0 A=0 B=0 Output=0
+PASS: Reset=0 Enable=0 A=0 B=1 Output=0
+PASS: Reset=0 Enable=0 A=1 B=0 Output=0
+PASS: Reset=0 Enable=0 A=1 B=1 Output=0
+PASS: Reset=0 Enable=1 A=0 B=0 Output=0
+PASS: Reset=0 Enable=1 A=0 B=1 Output=0
+PASS: Reset=0 Enable=1 A=1 B=0 Output=0
+PASS: Reset=0 Enable=1 A=1 B=1 Output=1
+PASS: Reset=1 Enable=0 A=0 B=0 Output=0
+PASS: Reset=1 Enable=0 A=0 B=1 Output=0
+PASS: Reset=1 Enable=0 A=1 B=0 Output=0
+PASS: Reset=1 Enable=0 A=1 B=1 Output=0
+PASS: Reset=1 Enable=1 A=0 B=0 Output=0
+PASS: Reset=1 Enable=1 A=0 B=1 Output=0
+PASS: Reset=1 Enable=1 A=1 B=0 Output=0
+PASS: Reset=1 Enable=1 A=1 B=1 Output=0
+PASS: TEST 17 - Unknown X input, Output=x
+PASS: TEST 18 - High impedance Z input, Output=x
+----------------------------------------
+DIGITAL CONTROLLER VERIFICATION SUMMARY
+----------------------------------------
+TOTAL TESTS : 18
+PASSED      : 18
+FAILED      : 0
+----------------------------------------
+$finish called at time : 186 ns : File "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" Line 153
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'digital_controller_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:06 . Memory (MB): peak = 1757.496 ; gain = 0.000
+close_sim
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\digital_controller_tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\Digital_controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\digital_controller_tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\digital_controller_tb.v:]
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Fri Dec 25 23:27:14 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'digital_controller_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/2026.1/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'digital_controller_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj digital_controller_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "digital_controller_tb_behav -key {Behavioral:sim_1:Functional:digital_controller_tb} -tclbatch {digital_controller_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source digital_controller_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+----------------------------------------
+DIGITAL CONTROLLER VERIFICATION STARTED
+----------------------------------------
+PASS: Reset=0 Enable=0 A=0 B=0 Output=0
+PASS: Reset=0 Enable=0 A=0 B=1 Output=0
+PASS: Reset=0 Enable=0 A=1 B=0 Output=0
+PASS: Reset=0 Enable=0 A=1 B=1 Output=0
+PASS: Reset=0 Enable=1 A=0 B=0 Output=0
+PASS: Reset=0 Enable=1 A=0 B=1 Output=0
+PASS: Reset=0 Enable=1 A=1 B=0 Output=0
+PASS: Reset=0 Enable=1 A=1 B=1 Output=1
+PASS: Reset=1 Enable=0 A=0 B=0 Output=0
+PASS: Reset=1 Enable=0 A=0 B=1 Output=0
+PASS: Reset=1 Enable=0 A=1 B=0 Output=0
+PASS: Reset=1 Enable=0 A=1 B=1 Output=0
+PASS: Reset=1 Enable=1 A=0 B=0 Output=0
+PASS: Reset=1 Enable=1 A=0 B=1 Output=0
+PASS: Reset=1 Enable=1 A=1 B=0 Output=0
+PASS: Reset=1 Enable=1 A=1 B=1 Output=0
+PASS: TEST 17 - Unknown X input, Output=x
+PASS: TEST 18 - High impedance Z input, Output=x
+----------------------------------------
+DIGITAL CONTROLLER VERIFICATION SUMMARY
+----------------------------------------
+TOTAL TESTS : 18
+PASSED      : 18
+FAILED      : 0
+----------------------------------------
+$finish called at time : 186 ns : File "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" Line 153
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'digital_controller_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 1757.496 ; gain = 0.000
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\digital_controller_tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\Digital_controller.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\digital_controller_tb.v:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [C:\Users\HP\AppData\Roaming\Xilinx\Vivado\Documents\Vivado_Projects\SWYNEX_Digital_Controller\SWYNEX_Digital_Controller.srcs\sources_1\new\digital_controller_tb.v:]
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+ERROR: [Common 17-180] Spawn failed: The operation completed successfully.
+
+update_compile_order -fileset sources_1
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Fri Dec 25 23:33:24 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'digital_controller_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/2026.1/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'digital_controller_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj digital_controller_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/Digital_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller_tb
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.digital_controller
+Compiling module xil_defaultlib.digital_controller_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot digital_controller_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "digital_controller_tb_behav -key {Behavioral:sim_1:Functional:digital_controller_tb} -tclbatch {digital_controller_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source digital_controller_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+----------------------------------------
+DIGITAL CONTROLLER VERIFICATION STARTED
+----------------------------------------
+PASS: T01 | Reset=0 Enable=0 A=0 B=0 | Output=0
+PASS: T02 | Reset=0 Enable=0 A=0 B=1 | Output=0
+PASS: T03 | Reset=0 Enable=0 A=1 B=0 | Output=0
+PASS: T04 | Reset=0 Enable=0 A=1 B=1 | Output=0
+PASS: T05 | Reset=0 Enable=1 A=0 B=0 | Output=0
+PASS: T06 | Reset=0 Enable=1 A=0 B=1 | Output=0
+PASS: T07 | Reset=0 Enable=1 A=1 B=0 | Output=0
+PASS: T08 | Reset=0 Enable=1 A=1 B=1 | Output=1
+PASS: T09 | Reset=1 Enable=0 A=0 B=0 | Output=0
+PASS: T10 | Reset=1 Enable=0 A=0 B=1 | Output=0
+PASS: T11 | Reset=1 Enable=0 A=1 B=0 | Output=0
+PASS: T12 | Reset=1 Enable=0 A=1 B=1 | Output=0
+PASS: T13 | Reset=1 Enable=1 A=0 B=0 | Output=0
+PASS: T14 | Reset=1 Enable=1 A=0 B=1 | Output=0
+PASS: T15 | Reset=1 Enable=1 A=1 B=0 | Output=0
+PASS: T16 | Reset=1 Enable=1 A=1 B=1 | Output=0
+PASS: T17 | Unknown X input | Output=x
+PASS: T18 | High-impedance Z input | Output=x
+----------------------------------------
+TOTAL TESTS : 18
+PASSED      : 18
+FAILED      : 0
+----------------------------------------
+$finish called at time : 186 ns : File "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" Line 122
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'digital_controller_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+Command: launch_simulation  -mode behavioral
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Fri Dec 25 23:57:38 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'digital_controller_tb'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/2026.1/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'digital_controller_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj digital_controller_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/Digital_controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module digital_controller_tb
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: D:/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot digital_controller_tb_behav xil_defaultlib.digital_controller_tb xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.digital_controller
+Compiling module xil_defaultlib.digital_controller_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot digital_controller_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "digital_controller_tb_behav -key {Behavioral:sim_1:Functional:digital_controller_tb} -tclbatch {digital_controller_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source digital_controller_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+----------------------------------------
+DIGITAL CONTROLLER VERIFICATION STARTED
+----------------------------------------
+PASS: T01 | Reset=0 Enable=0 A=0 B=0 | Output=0
+PASS: T02 | Reset=0 Enable=0 A=0 B=1 | Output=0
+PASS: T03 | Reset=0 Enable=0 A=1 B=0 | Output=0
+PASS: T04 | Reset=0 Enable=0 A=1 B=1 | Output=0
+PASS: T05 | Reset=0 Enable=1 A=0 B=0 | Output=0
+PASS: T06 | Reset=0 Enable=1 A=0 B=1 | Output=0
+PASS: T07 | Reset=0 Enable=1 A=1 B=0 | Output=0
+PASS: T08 | Reset=0 Enable=1 A=1 B=1 | Output=1
+PASS: T09 | Reset=1 Enable=0 A=0 B=0 | Output=0
+PASS: T10 | Reset=1 Enable=0 A=0 B=1 | Output=0
+PASS: T11 | Reset=1 Enable=0 A=1 B=0 | Output=0
+PASS: T12 | Reset=1 Enable=0 A=1 B=1 | Output=0
+PASS: T13 | Reset=1 Enable=1 A=0 B=0 | Output=0
+PASS: T14 | Reset=1 Enable=1 A=0 B=1 | Output=0
+PASS: T15 | Reset=1 Enable=1 A=1 B=0 | Output=0
+PASS: T16 | Reset=1 Enable=1 A=1 B=1 | Output=0
+PASS: T17 | Unknown X input | Output=x
+PASS: T18 | High-impedance Z input | Output=x
+----------------------------------------
+TOTAL TESTS : 18
+PASSED      : 18
+FAILED      : 0
+----------------------------------------
+$finish called at time : 186 ns : File "C:/Users/HP/AppData/Roaming/Xilinx/Vivado/Documents/Vivado_Projects/SWYNEX_Digital_Controller/SWYNEX_Digital_Controller.srcs/sources_1/new/digital_controller_tb.v" Line 122
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'digital_controller_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1771.391 ; gain = 12.570
