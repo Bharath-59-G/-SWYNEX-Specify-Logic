@@ -1,0 +1,8 @@
+field,example,meaning_or_unit
+case_id,T01,Unique test case identifier; preserve as text
+reset,0,Active-high synchronous reset; allowed values 0 or 1
+enable,0,Controller enable signal; allowed values 0 or 1
+input_a,0,First digital input; allowed values 0 or 1
+input_b,0,Second digital input; allowed values 0 or 1
+expected_output,0,Expected registered output; allowed values 0 or 1
+
