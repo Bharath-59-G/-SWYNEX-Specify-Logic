@@ -1,91 +1,122 @@
-SWYNEX VLSI Design Internship
+# SWYNEX VLSI Design Internship
+## Task 01: Specify Logic
 
+### 1. Project Overview
 
-Task 1: Specify Logic
+This project specifies and verifies a simulated Digital Controller using Verilog HDL. The controller evaluates an active-high reset, enable signal, and two single-bit digital inputs (`input_a` and `input_b`) on the rising edge of the clock to generate `expected_output`.
 
+### 2. Objective
 
-1. Project Overview
+To formally define the controller's logic and truth table, prepare the input datasets, document hardware assumptions, and verify normal and edge-case behavior through behavioral simulation.
 
-This project specifies and verifies a simulated Digital Controller using Verilog HDL. The controller evaluates active-high reset, enable, and two single-bit digital inputs (input_a, input_b) on the rising edge of clk to generate expected_output.
+### 3. Input and Output Signals
 
-2. Objective
+| Signal | Description | Values |
+|---|---|---|
+| clk | Rising-edge clock signal | 0 or 1 |
+| reset | Active-high synchronous reset with highest priority | 0 or 1 |
+| enable | Active-high controller enable | 0 or 1 |
+| input_a | First single-bit digital input | 0 or 1 |
+| input_b | Second single-bit digital input | 0 or 1 |
+| expected_output | Registered single-bit output | 0 or 1 |
 
-To formally define the controller's truth table and hardware assumptions, prepare unmodified input datasets, and validate normal and edge-case behavior through behavioral simulation.
+### 4. Boolean Logic Expression
 
-3. Input and Output Signals
+```verilog
+expected_output = (~reset) & enable & input_a & input_b;
+```
 
+The output becomes HIGH (1) only when reset is LOW (0), and enable, input_a, and input_b are all HIGH (1). This condition is represented by test case T08.
 
-Signal	Description	Values
-clk
-	Rising-edge clock signal	0 or 1
-reset
-	Active-high synchronous reset (highest priority)	0 or 1
-enable
-	Active-high controller enable	0 or 1
-input_a
-	First single-bit digital input	0 or 1
-input_b
-	Second single-bit digital input	0 or 1
-expected_output
-	Registered single-bit output	0 or 1
+The expression represents the value captured by the output register at the rising edge of the clock.
 
-3. Input and Output SignalsExport to Sheets
+### 5. Design Operation and Assumptions
 
-4. Boolean Logic Expression
+- **Clocking:** All output updates occur synchronously on the rising edge of `clk`.
+- **Reset Priority:** When reset is HIGH (1), `expected_output` is forced LOW (0), overriding enable and data inputs.
+- **Enable Gating:** When reset is LOW (0) and enable is LOW (0), the output becomes LOW (0).
+- **Active Operation:** When reset is LOW (0) and enable is HIGH (1), the output is determined by the AND operation of `input_a` and `input_b`.
+- **Unknown and High-Impedance Inputs:** When reset is LOW and enable is HIGH, an unknown (X) or high-impedance (Z) data input propagates as X through the AND operation in simulation.
 
-expected_output = (~reset) & enable & input_a & input_b
-The output becomes HIGH (1) exclusively when reset is LOW (0) and enable, input_a, and input_b are all HIGH (1) (Case T08).
+### 6. Repository Structure
 
-5. Design Operation & Assumptions
+```text
+SWYNEX-Specify-Logic/
+│
+├── inputs/
+│   ├── practice-data.csv
+│   └── data-dictionary.csv
+│
+├── outputs/
+│   ├── truth_table.csv
+│   └── validation_results.csv
+│
+├── rtl/
+│   └── digital_controller.v
+│
+├── testbench/
+│   └── digital_controller_tb.v
+│
+├── evidence/
+│   ├── simulation_log.txt
+│   ├── additional_verification.txt
+│   └── waveform_screenshot.png
+│
+└── README.md
+```
 
-• Clocking: All output updates occur synchronously on the rising edge of clk.
-• Reset Priority: When reset is HIGH (1), expected_output is forced LOW (0), overriding enable and data inputs.
-• Enable Gating: When reset is LOW (0) and enable is LOW (0), expected_output remains LOW (0).
-• Active Operation: When reset is LOW (0) and enable is HIGH (1), expected_output evaluates input_a & input_b.
-• Missing / Unknown Values: Unknown (X) or high-impedance (Z) inputs are never silently replaced with 0 and propagate cleanly as X.
+### 7. Simulation and Verification Summary
 
-6. Repository Structure
+**Simulation Tool:** Xilinx Vivado 2026.1  
+**Simulation Type:** Behavioral Simulation  
+**Design Language:** Verilog HDL
 
-• inputs/ – Unmodified practice-data.csv (16 combinations) and data-dictionary.csv.
-• outputs/ – truth_table.csv (16-row specification) and validation_results.csv (18-case verification matrix).
-• rtl/ – Synthesizable Verilog RTL source (digital_controller.v).
-• testbench/ – Self-checking Verilog testbench (digital_controller_tb.v).
-• evidence/ – Vivado simulation logs (simulation_log.txt) and waveform/console screenshots.
+| Verification Metric | Result |
+|---|---:|
+| Total test cases | 18 |
+| Passed test cases | 18 |
+| Failed test cases | 0 |
+| Binary combinations (T01–T16) | 16/16 PASS |
+| Unknown X input test (T17) | PASS |
+| High-impedance Z input test (T18) | PASS |
 
-7. Simulation & Verification Summary
+**Overall Simulation Result: PASS**
 
-Simulation Tool: Xilinx Vivado 2026.1
-Simulation Type: Behavioral Simulation
+All 18 test cases passed in the recorded Vivado simulation without functional failures.
 
-Verification Metric	Result
-Total test cases
-	18
-Passed
-	18
-Failed
-	0
-Binary combinations (T01–T16)
-	16/16 PASS
-Unknown X input test (T17)
-	PASS
-High-impedance Z input test (T18)
-	PASS
+### 8. How to Reproduce
 
-7. Simulation & Verification SummaryExport to Sheets
+1. Open Xilinx Vivado 2026.1 or another compatible Verilog simulator.
+2. Create a new RTL project.
+3. Add `rtl/digital_controller.v` as the design source.
+4. Add `testbench/digital_controller_tb.v` as the simulation source.
+5. Set `digital_controller_tb` as the simulation top module.
+6. Run behavioral simulation until the testbench completes at approximately 186 ns.
+7. Check the simulation console for the following summary:
 
-8. How to Reproduce
+```text
+TOTAL TESTS : 18
+PASSED      : 18
+FAILED      : 0
+```
 
-1. Create a new RTL project in Xilinx Vivado (or any IEEE 1364-2005 Verilog simulator such as Icarus Verilog / EDA Playground).
-2. Add rtl/digital_controller.v as the design source and testbench/digital_controller_tb.v as the simulation source.
-3. Run Behavioral Simulation for at least 200 ns.
-4. Confirm the Tcl console prints TOTAL TESTS : 18 | PASSED : 18 | FAILED : 0 and compare against outputs/truth_table.csv and outputs/validation_results.csv.
+8. Compare the observed results with `outputs/truth_table.csv` and `outputs/validation_results.csv`.
 
-9. Limitations
+### 9. Limitations
 
-• 1-Bit Scalar Signals Only: Multi-bit data buses are not supported in this specification.
-• Stateless Evaluation: Multi-state FSM transitions and physical gate-level propagation delays are out of scope for behavioral simulation in Task 1.
-• Simulated Practice Dataset: All test cases use synthetic practice inputs rather than physical FPGA board hardware measurements.
+- **Single-Bit Signals:** The design supports only single-bit digital inputs and outputs.
+- **No Multi-State FSM:** Multi-state finite-state machine operations are outside the scope of this task.
+- **Behavioral Simulation:** Physical FPGA hardware measurements and hardware testing are not included.
+- **Synthetic Practice Dataset:** All test cases use prepared practice inputs rather than measurements from physical hardware.
+- **Input Domain Validation:** Missing CSV values and invalid numeric values are not checked by the current Verilog RTL or the 18-test simulation.
 
-10. Conclusion
+### 10. Conclusion
 
-The Digital Controller logic was formally specified and verified in Vivado 2026.1. All 18 test cases—including all 16 binary truth table states and X/Z edge cases—passed with zero failures.
+The Digital Controller was successfully specified and implemented using Verilog HDL and verified through behavioral simulation in Xilinx Vivado 2026.1. All 18 test cases, including the 16 binary input combinations and X/Z edge cases, passed with zero functional failures. The implementation satisfies the defined logic requirements.
+
+---
+
+**Project:** Digital Controller (Simulated)  
+**Internship:** SWYNEX VLSI Design Internship  
+**Task:** 01 – Specify Logic  
+**Simulation Status:** Successfully Verified
