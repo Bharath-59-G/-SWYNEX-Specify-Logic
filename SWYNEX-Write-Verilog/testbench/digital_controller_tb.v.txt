@@ -1,0 +1,66 @@
+`timescale 1ns / 1ps
+
+
+module digital_controller_tb;
+
+reg clk;
+reg reset;
+reg enable;
+reg input_a;
+reg input_b;
+
+wire expected_output;
+
+integer i;
+reg expected_value;
+
+digital_controller uut (
+.clk(clk),
+.reset(reset),
+.enable(enable),
+.input_a(input_a),
+.input_b(input_b),
+.expected_output(expected_output)
+);
+
+// Generate clock
+initial begin
+clk = 0;
+forever #5 clk = ~clk;
+end
+
+// Apply and check all 16 combinations
+initial begin
+reset = 0;
+enable = 0;
+input_a = 0;
+input_b = 0;
+
+for (i = 0; i < 16; i = i + 1) begin
+
+            @(negedge clk);
+
+reset  = (i >> 3) & 1;
+            enable = (i >> 2) & 1;
+            input_a = (i >> 1) & 1;
+            input_b = i & 1;
+
+expected_value =
+                (!reset) & enable & input_a & input_b;
+
+@(posedge clk);
+            #1;
+
+if (expected_output === expected_value)
+                $display("PASS: Test %0d", i + 1);
+            else
+                $display("FAIL: Test %0d, Expected=%b, Observed=%b",
+                         i + 1, expected_value, expected_output);
+
+        end
+
+$display("Simulation completed.");
+        $finish;
+    end
+
+endmodule

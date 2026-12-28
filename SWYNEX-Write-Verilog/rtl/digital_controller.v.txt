@@ -1,0 +1,25 @@
+
+`timescale 1ns / 1ps
+
+module digital_controller (
+    input  wire clk,
+    input  wire reset,
+    input  wire enable,
+    input  wire input_a,
+    input  wire input_b,
+    output reg  expected_output
+);
+
+    always @(posedge clk) begin
+        if (reset) begin
+            expected_output <= 1'b0;
+        end
+        else if (enable) begin
+            expected_output <= input_a & input_b;
+        end
+        else begin
+            expected_output <= 1'b0;
+        end
+    end
+
+endmodule
